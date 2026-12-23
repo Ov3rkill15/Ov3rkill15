@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-label="Lab Assistant and Tech Instructor, Telkom University. Stack: TypeScript, Go, Kotlin, Python, C++. Focus: full-stack, cyber security, AI, WebGL. Arch Linux. Motto: proof over claims.">
+<style>.k{animation:k 1s steps(1) infinite}@keyframes k{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.k{animation:none}}</style>
+<rect x="1" y="1" width="1198" height="358" rx="16" fill="#0d1424" stroke="#263449" stroke-width="2"/>
+<path d="M2 52H1198" stroke="#263449" stroke-width="2"/>
+<circle cx="30" cy="27" r="7" fill="#f87171"/><circle cx="54" cy="27" r="7" fill="#fbbf24"/><circle cx="78" cy="27" r="7" fill="#34d399"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace">
+<text x="600" y="33" font-size="16" text-anchor="middle" fill="#94a3b8">ov3rkill15@telkom-station: ~ neofetch</text>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="10"><path d="M165 92L265 265H65Z" stroke="#a78bfa"/><path d="M135 205L165 153L195 205M147 188H183" stroke="#22d3ee"/></g>
+<text x="330" y="108" font-size="19"><tspan fill="#22d3ee" font-weight="700">role</tspan><tspan x="440" fill="#e2e8f0">Lab Assistant &amp; Tech Instructor</tspan></text><text x="330" y="144" font-size="19"><tspan fill="#22d3ee" font-weight="700">study</tspan><tspan x="440" fill="#e2e8f0">S1 Teknologi Informasi, Telkom University</tspan></text><text x="330" y="180" font-size="19"><tspan fill="#22d3ee" font-weight="700">stack</tspan><tspan x="440" fill="#e2e8f0">TypeScript · Go · Kotlin · Python · C++</tspan></text><text x="330" y="216" font-size="19"><tspan fill="#22d3ee" font-weight="700">focus</tspan><tspan x="440" fill="#e2e8f0">Full-Stack · Cyber Security · AI · WebGL</tspan></text><text x="330" y="252" font-size="19"><tspan fill="#22d3ee" font-weight="700">os</tspan><tspan x="440" fill="#e2e8f0">Arch Linux x86_64</tspan></text><text x="330" y="288" font-size="19"><tspan fill="#22d3ee" font-weight="700">motto</tspan><tspan x="440" fill="#e2e8f0">"Proof over claims"</tspan></text>
+<text x="330" y="338" font-size="19" fill="#34d399">$ <tspan fill="#e2e8f0">building in public</tspan></text><rect class="k" x="559" y="322" width="11" height="20" fill="#34d399"/>
+</g></svg>
