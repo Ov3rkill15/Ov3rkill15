@@ -1,73 +1,44 @@
-<img src="./assets/header.svg" width="100%" alt="Muhamad Alwan Suryadi, Full-Stack Engineer and Cyber Security enthusiast" />
+<img src="./assets/hero.svg" width="100%" alt="Muhamad Alwan Suryadi, full-stack and cyber security. The letters of ALWAN are hashed into a Merkle tree." />
 
 <p align="center">
-<a href="https://cv-website-v2-three.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://linkedin.com/in/muhamad-alwan-suryadi-86671433b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:alwansuryadi25@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://cv-website-v2-three.vercel.app/"><img src="./assets/link-portfolio.svg" width="32%" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/muhamad-alwan-suryadi-86671433b"><img src="./assets/link-linkedin.svg" width="32%" alt="LinkedIn" /></a>
+<a href="mailto:alwansuryadi25@gmail.com"><img src="./assets/link-email.svg" width="32%" alt="Email" /></a>
 </p>
 
-## About
+I study Information Technology at **Telkom University** in Bandung, where I'm also a lab assistant and tech instructor. I build full-stack and interactive web projects, and I'm learning cyber security and GRC.
 
-I'm an Information Technology student at **Telkom University**, working as a **lab assistant and tech instructor**. I build full-stack and interactive web projects, and I'm digging into **cyber security and GRC**.
+My rule is **proof over claims**, so the banner is real. Each letter of ALWAN is hashed with SHA-256, then paired up until one hash is left.
 
-<img src="./assets/terminal.svg" width="100%" alt="Profile summary in a terminal window" />
+<details>
+<summary>Check the hash yourself</summary>
 
-## Featured Projects
+```python
+from hashlib import sha256
 
-### [GoalProof](https://github.com/Ov3rkill15/goalproof-Superteam-Hackathon)
-**Trustless World Cup prediction markets on Solana.** Matches are settled on-chain by verifying Merkle proofs of match data, so no oracle has to be trusted. Built for the Superteam World Cup Hackathon.
-<br/><sub><code>Solana</code> <code>Go</code> <code>TypeScript</code></sub>
+level = [sha256(c.encode()).digest() for c in "ALWAN"]
+while len(level) > 1:
+    if len(level) % 2:
+        level.append(level[-1])
+    level = [sha256(a + b).digest() for a, b in zip(level[::2], level[1::2])]
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Ov3rkill15/CV_project">CV Project</a></h3>
-Responsive dark-mode CV website with a Sui Move smart contract showcase.
-<br/><br/><sub><code>HTML</code> <code>CSS</code> <code>Sui Move</code></sub>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Ov3rkill15/Competitive-Programming">Competitive Programming</a></h3>
-My notes and solutions while learning algorithms and problem solving.
-<br/><br/><sub><code>Algorithms</code> <code>Problem Solving</code></sub>
-</td>
-</tr>
-</table>
+print(level[0].hex())
+# a35d592bdcc149928f422f8f31ba708a84b7c81c9a252a2d5cbe8590262a289d
+```
 
-## Tech Stack
+</details>
 
-<table>
-<tr>
-<td><b>Frontend</b></td>
-<td>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-<img src="https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
-<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-0891B2?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</td>
-</tr>
-<tr>
-<td><b>Backend &amp; Mobile</b></td>
-<td>
-<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
-<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-</td>
-</tr>
-<tr>
-<td><b>Tools</b></td>
-<td>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-</td>
-</tr>
-</table>
+## Projects
 
-## GitHub Activity
+<a href="https://github.com/Ov3rkill15/goalproof-Superteam-Hackathon"><img src="./assets/goalproof.svg" width="100%" alt="GoalProof: World Cup prediction markets on Solana, settled with on-chain proofs. Go, TypeScript, Solana." /></a>
+
+Built for the Superteam World Cup Hackathon. The proof: [a market settled on devnet](https://explorer.solana.com/tx/UqgCj5GxGTAmCxTJ89yD7pfhs7axp8NBdn5L2CcKHqtkCYAkBGgS8SySoSTUS8ZxHDyqfxu2LmLuTASLhbQNMMy?cluster=devnet), checked by the program itself.
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=Ov3rkill15&hide_border=true&background=0A0F1C&ring=22D3EE&fire=A78BFA&currStreakNum=F1F5F9&sideNums=F1F5F9&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B" width="100%" alt="GitHub streak" />
+<a href="https://github.com/Ov3rkill15/CV_project"><img src="./assets/cv-project.svg" width="49%" alt="CV project: my CV site, with a Sui Move contract" /></a>
+<a href="https://github.com/Ov3rkill15/Competitive-Programming"><img src="./assets/competitive-programming.svg" width="49%" alt="Competitive programming: algorithm notes and solutions" /></a>
 </p>
 
+## Stack
+
+<img src="./assets/stack.svg" width="100%" alt="TypeScript, React, Next.js, Vue, Three.js, Tailwind, Go, Kotlin, Python, C++, Linux, Git" />
